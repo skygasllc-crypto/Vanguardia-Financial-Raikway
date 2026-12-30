@@ -1,0 +1,9 @@
+{
+  "name": "vanguardia-financial-deploy",
+  "private": true,
+  "description": "Railway IaC SDK for .railway/railway.ts",
+  "devDependencies": {
+    "railway": "^3.26.0"
+  },
+  "type": "module"
+}

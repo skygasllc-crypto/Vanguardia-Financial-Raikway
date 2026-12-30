@@ -1,3 +1,6 @@
+# Local development stack only (Postgres, Redis, backend on localhost:8000).
+# Railway does not run this file. The Railway deployment is defined in
+# .railway/railway.ts — see RAILWAY.md.
 services:
   postgres:
     image: postgres:16-alpine
